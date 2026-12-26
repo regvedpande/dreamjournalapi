@@ -1,8 +1,21 @@
+![Dream Journal — SENTIMENT ANALYSIS API](docs/portfolio/cover.svg)
+
 # Dream Journal | Sentiment Analysis API
 
-**Python · FastAPI · NLP**
+`Python` &nbsp; `FastAPI` &nbsp; `NLP`
 
 A small API experiment for exploring text sentiment, with separate request models, analyzer utilities and tests.
+
+[Explore the source](#explore-the-source) · [Local development](#local-development) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| AI experiment | What to explore |
+| :--- | :--- |
+| **FastAPI endpoint** | Analyzer service |
+| **Tests** | See the implementation and project-specific notes below. |
 
 ## Explore the source
 
@@ -23,4 +36,6 @@ uvicorn src.main:app --reload
 
 Open http://127.0.0.1:8000/docs to explore POST /analyze-dream. Use fictional text; predictions are not clinical or psychological assessments.
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
